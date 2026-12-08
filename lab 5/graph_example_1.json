@@ -1,0 +1,15 @@
+{
+  "Nodes": [
+    { "Name": "A", "X": 400, "Y": 300 },
+    { "Name": "B", "X": 200, "Y": 150 },
+    { "Name": "C", "X": 600, "Y": 150 },
+    { "Name": "D", "X": 200, "Y": 450 },
+    { "Name": "E", "X": 600, "Y": 450 }
+  ],
+  "Edges": [
+    { "FromName": "A", "ToName": "B", "Weight": 3 },
+    { "FromName": "A", "ToName": "C", "Weight": 5 },
+    { "FromName": "A", "ToName": "D", "Weight": 2 },
+    { "FromName": "A", "ToName": "E", "Weight": 8 }
+  ]
+}
